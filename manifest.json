@@ -1,0 +1,8 @@
+{
+  "name": "Pitch Shift",
+  "description": "Change the pitch of anything Spotify plays (±12 semitones + cents) without changing speed. High-quality Signalsmith Stretch engine. Requires a free virtual audio cable — see README.",
+  "preview": "preview.png",
+  "main": "pitchShift.js",
+  "readme": "README.md",
+  "tags": ["pitch", "audio", "transpose", "karaoke"]
+}
